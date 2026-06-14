@@ -2,9 +2,9 @@ const steamUser = require('steam-user');
 const steamTotp = require('steam-totp');
 const keep_alive = require('./keep_alive.js')
 
-var username = process.env.username;
+var username = process.env.Username;
 var password = process.env.password;
-var shared_secret = process.env.shared;
+var shared_secret = process.env.share;
 
 var games = [730, 440, 570];  // Enter here AppIDs of the needed games
 var status = 1;  // 1 - online, 7 - invisible
